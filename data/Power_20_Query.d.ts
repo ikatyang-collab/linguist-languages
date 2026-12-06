@@ -5,7 +5,7 @@ declare const _: {
   readonly extensions: readonly ['.pq']
   readonly languageId: 37496382
   readonly tmScope: 'source.powerquery'
-  readonly aliases: readonly ['powerquery']
+  readonly aliases: readonly ['powerquery', 'm language', 'm formula language']
   readonly color: '#d38e0d'
 }
 

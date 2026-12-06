@@ -6,6 +6,6 @@ export default {
   filenames: ['mix.lock'],
   languageId: 100,
   tmScope: 'source.elixir',
-  color: '#6e4a7e',
+  color: '#8847B9',
   interpreters: ['elixir'],
 }

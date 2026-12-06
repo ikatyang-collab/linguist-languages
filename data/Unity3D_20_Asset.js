@@ -10,6 +10,7 @@ export default {
     '.meta',
     '.prefab',
     '.unity',
+    '.wlt',
   ],
   languageId: 380,
   tmScope: 'source.yaml',

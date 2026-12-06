@@ -6,6 +6,6 @@ export default {
   filenames: ['nextflow.config'],
   languageId: 506780613,
   tmScope: 'source.nextflow',
-  color: '#3ac486',
+  color: '#0DC09D',
   interpreters: ['nextflow'],
 }

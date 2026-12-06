@@ -8,7 +8,7 @@ declare const _: {
   readonly codemirrorMode: 'apl'
   readonly codemirrorMimeType: 'text/apl'
   readonly color: '#5A8164'
-  readonly interpreters: readonly ['apl', 'aplx', 'dyalog']
+  readonly interpreters: readonly ['apl', 'aplx', 'dyalog', 'dyalogscript']
 }
 
 export default _

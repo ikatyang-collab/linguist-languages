@@ -4,7 +4,7 @@ export default {
   aceMode: 'markdown',
   extensions: ['.svx'],
   languageId: 566198445,
-  tmScope: 'none',
+  tmScope: 'text.html.pfm',
   codemirrorMode: 'gfm',
   codemirrorMimeType: 'text/x-gfm',
   color: '#5f9ea0',

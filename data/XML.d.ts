@@ -96,6 +96,7 @@ declare const _: {
     '.vxml',
     '.wixproj',
     '.workflow',
+    '.wsb',
     '.wsdl',
     '.wsf',
     '.wxi',

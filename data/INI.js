@@ -23,9 +23,11 @@ export default {
   ],
   filenames: [
     '.buckconfig',
+    '.codespellrc',
     '.coveragerc',
     '.flake8',
     '.gitreview',
+    '.perlcriticrc',
     '.pylintrc',
     'HOSTS',
     'buildozer.spec',

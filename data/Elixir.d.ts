@@ -6,7 +6,7 @@ declare const _: {
   readonly filenames: readonly ['mix.lock']
   readonly languageId: 100
   readonly tmScope: 'source.elixir'
-  readonly color: '#6e4a7e'
+  readonly color: '#8847B9'
   readonly interpreters: readonly ['elixir']
 }
 

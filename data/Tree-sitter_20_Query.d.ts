@@ -1,11 +1,13 @@
 declare const _: {
   readonly name: 'Tree-sitter Query'
-  readonly type: 'programming'
-  readonly aceMode: 'text'
+  readonly type: 'data'
+  readonly aceMode: 'scheme'
   readonly extensions: readonly ['.scm']
   readonly languageId: 436081647
-  readonly tmScope: 'source.scm'
+  readonly tmScope: 'source.tsq'
   readonly aliases: readonly ['tsq']
+  readonly codemirrorMode: 'scheme'
+  readonly codemirrorMimeType: 'text/x-scheme'
   readonly color: '#8ea64c'
 }
 

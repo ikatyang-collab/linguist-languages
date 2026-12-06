@@ -18,6 +18,7 @@ export default {
     '.rpy',
     '.spec',
     '.tac',
+    '.vpy',
     '.wsgi',
     '.xpy',
   ],
