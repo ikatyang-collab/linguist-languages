@@ -4,6 +4,8 @@ declare const _: {
   readonly aceMode: 'sh'
   readonly filenames: readonly [
     '.ackrc',
+    '.ert-runner',
+    '.perltidyrc',
     '.rspec',
     '.yardopts',
     'ackrc',

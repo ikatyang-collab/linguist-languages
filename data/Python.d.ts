@@ -18,6 +18,7 @@ declare const _: {
     '.rpy',
     '.spec',
     '.tac',
+    '.vpy',
     '.wsgi',
     '.xpy',
   ]

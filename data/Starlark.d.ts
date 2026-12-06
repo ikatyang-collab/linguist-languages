@@ -2,7 +2,7 @@ declare const _: {
   readonly name: 'Starlark'
   readonly type: 'programming'
   readonly aceMode: 'python'
-  readonly extensions: readonly ['.bzl', '.star']
+  readonly extensions: readonly ['.bzl', '.MODULE.bazel', '.star']
   readonly filenames: readonly [
     'BUCK',
     'BUILD',

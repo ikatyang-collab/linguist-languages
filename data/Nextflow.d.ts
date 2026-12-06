@@ -6,7 +6,7 @@ declare const _: {
   readonly filenames: readonly ['nextflow.config']
   readonly languageId: 506780613
   readonly tmScope: 'source.nextflow'
-  readonly color: '#3ac486'
+  readonly color: '#0DC09D'
   readonly interpreters: readonly ['nextflow']
 }
 

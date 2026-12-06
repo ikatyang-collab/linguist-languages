@@ -2,7 +2,7 @@ declare const _: {
   readonly name: 'Scala'
   readonly type: 'programming'
   readonly aceMode: 'scala'
-  readonly extensions: readonly ['.scala', '.kojo', '.sbt', '.sc']
+  readonly extensions: readonly ['.scala', '.kojo', '.mill', '.sbt', '.sc']
   readonly languageId: 341
   readonly tmScope: 'source.scala'
   readonly codemirrorMode: 'clike'

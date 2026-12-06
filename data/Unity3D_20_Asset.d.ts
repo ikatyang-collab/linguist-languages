@@ -10,6 +10,7 @@ declare const _: {
     '.meta',
     '.prefab',
     '.unity',
+    '.wlt',
   ]
   readonly languageId: 380
   readonly tmScope: 'source.yaml'

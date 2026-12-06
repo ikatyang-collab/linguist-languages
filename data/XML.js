@@ -96,6 +96,7 @@ export default {
     '.vxml',
     '.wixproj',
     '.workflow',
+    '.wsb',
     '.wsdl',
     '.wsf',
     '.wxi',

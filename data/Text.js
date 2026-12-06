@@ -33,6 +33,13 @@ export default {
   ],
   languageId: 372,
   tmScope: 'none',
-  aliases: ['fundamental', 'plain text'],
+  aliases: [
+    'fundamental',
+    'indented text',
+    'plain text',
+    'paragraph indent text',
+    'parindent',
+  ],
+  codemirrorMimeType: 'text/plain',
   wrap: true,
 }

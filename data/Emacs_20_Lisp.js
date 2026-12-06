@@ -2,7 +2,7 @@ export default {
   name: 'Emacs Lisp',
   type: 'programming',
   aceMode: 'lisp',
-  extensions: ['.el', '.emacs', '.emacs.desktop'],
+  extensions: ['.el', '.eld', '.emacs', '.emacs.desktop'],
   filenames: [
     '.abbrev_defs',
     '.emacs',
@@ -18,7 +18,7 @@ export default {
   ],
   languageId: 102,
   tmScope: 'source.emacs.lisp',
-  aliases: ['cask', 'eask', 'elisp', 'emacs'],
+  aliases: ['cask', 'eask', 'elisp', 'emacs', 'lisp data'],
   codemirrorMode: 'commonlisp',
   codemirrorMimeType: 'text/x-common-lisp',
   color: '#c065db',

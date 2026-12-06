@@ -5,6 +5,6 @@ export default {
   extensions: ['.pq'],
   languageId: 37496382,
   tmScope: 'source.powerquery',
-  aliases: ['powerquery'],
+  aliases: ['powerquery', 'm language', 'm formula language'],
   color: '#d38e0d',
 }

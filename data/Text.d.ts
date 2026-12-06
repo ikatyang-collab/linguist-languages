@@ -33,7 +33,14 @@ declare const _: {
   ]
   readonly languageId: 372
   readonly tmScope: 'none'
-  readonly aliases: readonly ['fundamental', 'plain text']
+  readonly aliases: readonly [
+    'fundamental',
+    'indented text',
+    'plain text',
+    'paragraph indent text',
+    'parindent',
+  ]
+  readonly codemirrorMimeType: 'text/plain'
   readonly wrap: true
 }
 

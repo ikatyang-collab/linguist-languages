@@ -30,6 +30,7 @@ declare const _: {
     '.all-contributorsrc',
     '.arcconfig',
     '.auto-changelog',
+    '.autorc',
     '.c8rc',
     '.htmlhintrc',
     '.imgbotconfig',

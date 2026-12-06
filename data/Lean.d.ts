@@ -5,6 +5,7 @@ declare const _: {
   readonly extensions: readonly ['.lean', '.hlean']
   readonly languageId: 197
   readonly tmScope: 'source.lean'
+  readonly color: '#3d6ac9'
 }
 
 export default _

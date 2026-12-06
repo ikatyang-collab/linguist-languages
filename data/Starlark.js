@@ -2,7 +2,7 @@ export default {
   name: 'Starlark',
   type: 'programming',
   aceMode: 'python',
-  extensions: ['.bzl', '.star'],
+  extensions: ['.bzl', '.MODULE.bazel', '.star'],
   filenames: [
     'BUCK',
     'BUILD',

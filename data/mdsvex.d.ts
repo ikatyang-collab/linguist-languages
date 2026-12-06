@@ -4,7 +4,7 @@ declare const _: {
   readonly aceMode: 'markdown'
   readonly extensions: readonly ['.svx']
   readonly languageId: 566198445
-  readonly tmScope: 'none'
+  readonly tmScope: 'text.html.pfm'
   readonly codemirrorMode: 'gfm'
   readonly codemirrorMimeType: 'text/x-gfm'
   readonly color: '#5f9ea0'

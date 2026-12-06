@@ -8,5 +8,5 @@ export default {
   codemirrorMode: 'apl',
   codemirrorMimeType: 'text/apl',
   color: '#5A8164',
-  interpreters: ['apl', 'aplx', 'dyalog'],
+  interpreters: ['apl', 'aplx', 'dyalog', 'dyalogscript'],
 }

@@ -2,7 +2,7 @@ export default {
   name: 'Scala',
   type: 'programming',
   aceMode: 'scala',
-  extensions: ['.scala', '.kojo', '.sbt', '.sc'],
+  extensions: ['.scala', '.kojo', '.mill', '.sbt', '.sc'],
   languageId: 341,
   tmScope: 'source.scala',
   codemirrorMode: 'clike',
